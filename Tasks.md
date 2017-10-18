@@ -1,6 +1,7 @@
 - [ ] Create dummy (mini) image for dev
 - [x] Calculate overall dice score (per label) -> statistics.py
-- [ ] Try with positions features only, try with non-position features only
 - [ ] Create graph with performance based on various hyperparameters (e.g. tree size)
 - [ ] Decision forest: do cross validation with a few parameters
-- [ ] Test with sinle features (which one contributes how much)
+- [ ] Test with sinle features (which one contributes how much) / feature importance
+- [ ] RandomizedTrainingMaskGenerator
+- [ ] Look at results (how well is the segmentation), samples for papers
