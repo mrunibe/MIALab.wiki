@@ -3,5 +3,5 @@
 - [ ] Create graph with performance based on various hyperparameters (e.g. tree size)
 - [ ] Decision forest: do cross validation with a few parameters
 - [ ] Test with sinle features (which one contributes how much) / feature importance
-- [ ] RandomizedTrainingMaskGenerator
+- [ ] Try with different RandomizedTrainingMaskGenerator
 - [ ] Look at results (how well is the segmentation), samples for papers
