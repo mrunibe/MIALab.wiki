@@ -7,4 +7,4 @@
 - [ ] Paper review (all)
 - [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.004]
 - [ ] Look at results (how well is the segmentation), samples for papers
-- [ ] tex ieee template (MR)
+- [x] tex ieee template (MR)
