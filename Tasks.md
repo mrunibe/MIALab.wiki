@@ -5,6 +5,6 @@
 - [ ] Test with single features (which one contributes how much) / feature importance. Start with DF (MM)
 - [ ] SGD (MR)
 - [ ] Paper review (all)
-- [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.004]
+- [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.04]
 - [ ] Look at results (how well is the segmentation), samples for papers
 - [x] tex ieee template (MR)
