@@ -1,11 +1,12 @@
 - [x] Calculate overall dice score (per label) -> statistics.py
 - [ ] Create graph with performance based on various hyperparameters (e.g. tree size)
 - [ ] Create graph with training set sizes (for all algorithms)
-- [ ] Decision forest: do cross validation with a few parameters (JR)
-- [ ] Test with single features (which one contributes how much) / feature importance. Start with DF (MM)
-- [ ] SGD (MR)
+- [x] Decision forest: do cross validation with a few parameters (JR)
+- [x] Test with single features (which one contributes how much) / feature importance. Start with DF (MM)
+- [x] SGD (MR)
 - [ ] Paper review (all)
 - [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.004]
 - [ ] Look at results (how well is the segmentation), samples for papers
 - [x] tex ieee template (MR)
 - [ ] Ensemble (combine probability matrix from several algos) (MR)
+- [ ] Use kNN for initialization of GMM (MM)
