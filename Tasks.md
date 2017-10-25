@@ -8,3 +8,4 @@
 - [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.004]
 - [ ] Look at results (how well is the segmentation), samples for papers
 - [x] tex ieee template (MR)
+- [ ] Ensemble (combine probability matrix from several algos) (MR)
