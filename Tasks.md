@@ -10,5 +10,5 @@
 - [x] tex ieee template (MR)
 - [ ] Ensemble (combine probability matrix from several algos) (MR)
 - [ ] Use kNN for initialization of GMM (MM)
-- [ ] Normalize features (mean 0, std 1) --> at the end of feature extaction before training
+- [x] Normalize features (mean 0, std 1) --> NORMALIZE_FEATURES. Worse results?!
 - [ ] Manual correction of 2-3 ground truth images
