@@ -13,5 +13,5 @@
 - [x] Normalize features (mean 0, std 1) (MR) --> NORMALIZE_FEATURES. Worse results?!
 - [ ] Scale coordinates instead of normalize (by max image size)
 - [ ] boxplots (MR)
-- [ ] Generate data for 70 (for boxploat and ensemble)
+- [ ] Generate data for 70 (for boxplot and ensemble) (MR)
 - [ ] Test with new first order features (from original branch)
