@@ -13,3 +13,4 @@
 - [ ] Normalize features (mean 0, std 1) --> NORMALIZE_FEATURES. Worse results?! ==> Scale coordinates only (by max image size)
 - [ ] Manual correction of 2-3 ground truth images
 - [ ] boxplots (MR)
+- [ ] Test with new first order features (from original branch)
