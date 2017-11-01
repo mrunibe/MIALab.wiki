@@ -10,7 +10,8 @@
 - [x] tex ieee template (MR)
 - [ ] Ensemble (combine probability matrix from several algos) (MR)
 - [ ] Use kNN for initialization of GMM (MM)
-- [ ] Normalize features (mean 0, std 1) --> NORMALIZE_FEATURES. Worse results?! ==> Scale coordinates only (by max image size)
+- [x] Normalize features (mean 0, std 1) (MR) --> NORMALIZE_FEATURES. Worse results?!
+- [ ] Scale coordinates instead of normalize (by max image size)
 - [ ] Manual correction of 2-3 ground truth images
 - [ ] boxplots (MR)
 - [ ] Test with new first order features (from original branch)
