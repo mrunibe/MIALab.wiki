@@ -12,6 +12,6 @@
 - [ ] Use kNN for initialization of GMM (MM)
 - [x] Normalize features (mean 0, std 1) (MR) --> NORMALIZE_FEATURES. Worse results?!
 - [ ] Scale coordinates instead of normalize (by max image size)
-- [ ] Manual correction of 2-3 ground truth images
 - [ ] boxplots (MR)
+- [ ] Generate data for 70 (for boxploat and ensemble)
 - [ ] Test with new first order features (from original branch)
