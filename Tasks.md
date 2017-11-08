@@ -14,4 +14,8 @@
 - [ ] Scale coordinates instead of normalize (by max image size)
 - [ ] boxplots (MR)
 - [ ] Generate data for 70 (for boxplot and ensemble) (MR)
+- [ ] Generate data for result table subset features DF (MM)
+- [ ] Generate data for result table subset features kNN (JR)
+- [ ] Generate data for result table subset features SVM (MR)
+- [ ] Generate data for result table subset features SGD (MM)
 - [ ] Test with new first order features (from original branch)
