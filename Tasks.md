@@ -12,7 +12,7 @@
 - [ ] Use kNN for initialization of GMM (MM)
 - [x] Normalize features (mean 0, std 1) (MR) --> NORMALIZE_FEATURES. Worse results?!
 - [ ] Scale coordinates instead of normalize (by max image size)
-- [ ] boxplots (MR)
+- [x] boxplots (MR)
 - [ ] Generate data for 70 (for boxplot and ensemble) (MR)
 - [ ] Generate data for result table subset features DF (MM)
 - [ ] Generate data for result table subset features kNN (JR)
