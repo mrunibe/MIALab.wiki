@@ -19,3 +19,4 @@
 - [ ] Generate data for result table subset features SVM (MR)
 - [ ] Generate data for result table subset features SGD (MM)
 - [ ] Test with new first order features (from original branch)
+- [ ] Consistend order (DF, kNN, SVM, SGD)
