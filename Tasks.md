@@ -1,21 +1,20 @@
 - [x] Calculate overall dice score (per label) -> statistics.py
-- [ ] Create graph with performance based on various hyperparameters (e.g. tree size)
-- [ ] Create graph with training set sizes (for all algorithms)
+- [x] Create graph with performance based on various hyperparameters (e.g. tree size)
+- [x] Create graph with training set sizes (for all algorithms)
 - [x] Decision forest: do cross validation with a few parameters (JR)
 - [x] Test with single features (which one contributes how much) / feature importance. Start with DF (MM)
 - [x] SGD (MR)
-- [ ] Paper review (all)
+- [x] Paper review (all)
 - [x] Try with different RandomizedTrainingMaskGenerator ==> Use [0.0003, 0.004, 0.003, 0.004]
-- [ ] Look at results (how well is the segmentation), samples for papers
+- [x] Look at results (how well is the segmentation), samples for papers
 - [x] tex ieee template (MR)
-- [ ] Ensemble (combine probability matrix from several algos) (MR)
-- [ ] Use kNN for initialization of GMM (MM)
+- [x] Ensemble (combine probability matrix from several algos) (MR)
 - [x] Normalize features (mean 0, std 1) (MR) --> NORMALIZE_FEATURES. Worse results?!
-- [ ] Scale coordinates instead of normalize (by max image size)
+- [x] Scale coordinates instead of normalize (by max image size)
 - [x] boxplots (MR)
 - [ ] Generate data for 70 (for boxplot and ensemble) (MR)
 - [ ] Generate data for result table subset features DF (MM)
-- [ ] Generate data for result table subset features kNN (JR)
+- [x] Generate data for result table subset features kNN (JR)
 - [ ] Generate data for result table subset features SVM (MR)
 - [ ] Generate data for result table subset features SGD (MM)
 - [ ] Test with new first order features (from original branch)
